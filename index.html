@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DriveLine Motors – Car Sales Australia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Modern font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <header>
+      <nav class="nav">
+        <div class="logo" onclick="scrollToSection('home')">
+          <div class="logo-icon">DM</div>
+          <div class="logo-text">
+            <span class="logo-title">DriveLine Motors</span>
+            <span class="logo-subtitle">New, Used & Advice</span>
+          </div>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home" class="active">Home</a>
+          <a href="#gallery">Inventory</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="nav-cta">Book a Call</a>
+        </div>
+
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HOME / HERO -->
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+          <div class="hero-content">
+            <div class="hero-pill">
+              <span class="hero-pill-dot"></span>
+              Car buying consultants – New & used vehicles in Australia
+            </div>
+            <h1>
+              Your next <span>car</span> is waiting.<br />
+              We help you choose the right one.
+            </h1>
+            <p class="hero-subtitle">
+              DriveLine Motors is your trusted partner for new and used cars in Australia,
+              with personalised advice, trade-ins and clear finance options.
+            </p>
+
+            <div class="hero-badges">
+              <div class="hero-badge">
+                <span>Always up-to-date stock</span>
+                <span>120+ cars across Australia</span>
+              </div>
+              <div class="hero-badge">
+                <span>Phone consultations</span>
+                <span>Free and without obligation</span>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <button class="btn-primary" onclick="scrollToSection('contact')">
+                Book a phone consultation
+                <span>📞</span>
+              </button>
+              <button class="btn-outline" onclick="scrollToSection('gallery')">
+                Browse available cars
+              </button>
+            </div>
+          </div>
+
+          <aside class="hero-side">
+            <div class="hero-card">
+              <h3>How our phone consultation works</h3>
+              <p>
+                In just a few minutes we go through your budget, lifestyle and priorities
+                (commute, family, weekend trips) and shortlist only cars that actually fit.
+              </p>
+              <div class="hero-features">
+                <div class="hero-feature">
+                  <span class="hero-feature-dot"></span>
+                  New &amp; used vehicles
+                </div>
+                <div class="hero-feature">
+                  <span class="hero-feature-dot"></span>
+                  Service history & kms checked
+                </div>
+                <div class="hero-feature">
+                  <span class="hero-feature-dot"></span>
+                  Trade-in options
+                </div>
+                <div class="hero-feature">
+                  <span class="hero-feature-dot"></span>
+                  Clear finance solutions
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card">
+              <h3>Why choose DriveLine Motors</h3>
+              <p>
+                Short, clear descriptions and no surprises: every car has
+                concise info on condition, warranty and total on-road costs.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ABOUT / BUSINESS DESCRIPTION -->
+      <section id="about">
+        <div class="section-inner">
+          <div class="section-header">
+            <span class="section-kicker">About us</span>
+            <h2 class="section-title">A digital showroom for smarter car buying</h2>
+            <p class="section-subtitle">
+              No endless, confusing listings: we present every vehicle with
+              short, intuitive information. In a few clicks you can filter by new/used,
+              model year, fuel type and price range.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-cards">
+              <div class="about-card">
+                <h3>New &amp; demo vehicles</h3>
+                <p>
+                  Selected new, demo and company cars with manufacturer warranty and
+                  available servicing packages across Australia.
+                </p>
+              </div>
+              <div class="about-card">
+                <h3>Certified used cars</h3>
+                <p>
+                  Only inspected vehicles with verified service history and kms,
+                  ready for delivery anywhere in Australia.
+                </p>
+              </div>
+              <div class="about-card">
+                <h3>Phone advice</h3>
+                <p>
+                  Book a call, tell us how you use your car, and we’ll suggest
+                  2–3 options that make sense for your everyday driving.
+                </p>
+              </div>
+              <div class="about-card">
+                <h3>Trade-ins & finance</h3>
+                <p>
+                  We can appraise your current vehicle and help structure a realistic
+                  repayment plan with Australian lenders.
+                </p>
+              </div>
+            </div>
+
+            <div class="about-highlight">
+              <strong>What you get in our online inventory:</strong>
+              <ul>
+                <li>Real photos of the vehicle, inside and out.</li>
+                <li>Key facts at a glance: kms, year, fuel type, transmission.</li>
+                <li>Instant tags showing if the car is new, demo or used.</li>
+                <li>Quick filters for city cars, SUVs, utes, EVs and more.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INVENTORY / GALLERY -->
+      <section id="gallery">
+        <div class="section-inner">
+          <div class="section-header">
+            <span class="section-kicker">Inventory</span>
+            <h2 class="section-title">Browse our current stock</h2>
+            <p class="section-subtitle">
+              Quickly filter between new and used, choose a minimum model year,
+              pick a fuel type and sort by price. Tap a cover photo to see more
+              images of that vehicle.
+            </p>
+          </div>
+
+          <div class="filters">
+            <div class="filter-group">
+              <span class="filter-label">Condition</span>
+              <select id="filterCondition">
+                <option value="all">All</option>
+                <option value="new">New / Demo</option>
+                <option value="used">Used</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Minimum year</span>
+              <input
+                type="number"
+                id="filterYear"
+                placeholder="e.g. 2018"
+                min="2005"
+                max="2025"
+              />
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Fuel type</span>
+              <select id="filterFuel">
+                <option value="all">All</option>
+                <option value="petrol">Petrol</option>
+                <option value="diesel">Diesel</option>
+                <option value="hybrid">Hybrid</option>
+                <option value="electric">Electric</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Sort by price</span>
+              <select id="filterSort">
+                <option value="none">No sorting</option>
+                <option value="price-asc">Lowest first</option>
+                <option value="price-desc">Highest first</option>
+              </select>
+            </div>
+
+            <button class="filter-reset" id="filterReset">Reset filters</button>
+          </div>
+
+          <div class="cars-grid" id="carsGrid">
+            <!-- CAR 1 -->
+            <article
+              class="car-card"
+              data-condition="new"
+              data-year="2024"
+              data-fuel="hybrid"
+              data-price="45990"
+              data-images="[&quot;https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/799443/pexels-photo-799443.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;]"
+            >
+              <div
+                class="car-image"
+                style="background-image:url('https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg?auto=compress&cs=tinysrgb&w=800');"
+              >
+                <span class="car-chip chip-new">New</span>
+              </div>
+              <div class="car-body">
+                <div class="car-title-line">
+                  <h3 class="car-title">Toyota RAV4 2.5 Hybrid AWD</h3>
+                  <span class="car-price">$45,990 drive-away*</span>
+                </div>
+                <div class="car-meta">
+                  <span>2024</span>
+                  <span>Delivery kms</span>
+                  <span>Hybrid</span>
+                  <span>Automatic</span>
+                </div>
+                <div class="car-footer">
+                  <span>Australia-wide warranty</span>
+                  <span class="car-link" onclick="scrollToSection('contact')"
+                    >Enquire</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- CAR 2 -->
+            <article
+              class="car-card"
+              data-condition="used"
+              data-year="2020"
+              data-fuel="diesel"
+              data-price="39990"
+              data-images="[&quot;https://images.pexels.com/photos/1402787/pexels-photo-1402787.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;]"
+            >
+              <div
+                class="car-image"
+                style="background-image:url('https://images.pexels.com/photos/1402787/pexels-photo-1402787.jpeg?auto=compress&cs=tinysrgb&w=800');"
+              >
+                <span class="car-chip chip-used">Used</span>
+              </div>
+              <div class="car-body">
+                <div class="car-title-line">
+                  <h3 class="car-title">Ford Ranger XLT 3.2 4x4</h3>
+                  <span class="car-price">$39,990</span>
+                </div>
+                <div class="car-meta">
+                  <span>2020</span>
+                  <span>72,000 km</span>
+                  <span>Diesel</span>
+                  <span>Automatic</span>
+                </div>
+                <div class="car-footer">
+                  <span>Full service history</span>
+                  <span class="car-link" onclick="scrollToSection('contact')"
+                    >Enquire</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- CAR 3 -->
+            <article
+              class="car-card"
+              data-condition="new"
+              data-year="2023"
+              data-fuel="electric"
+              data-price="67990"
+              data-images="[&quot;https://images.pexels.com/photos/799443/pexels-photo-799443.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/1402787/pexels-photo-1402787.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;]"
+            >
+              <div
+                class="car-image"
+                style="background-image:url('https://images.pexels.com/photos/799443/pexels-photo-799443.jpeg?auto=compress&cs=tinysrgb&w=800');"
+              >
+                <span class="car-chip chip-new">New</span>
+              </div>
+              <div class="car-body">
+                <div class="car-title-line">
+                  <h3 class="car-title">Tesla Model 3 RWD</h3>
+                  <span class="car-price">$67,990</span>
+                </div>
+                <div class="car-meta">
+                  <span>2023</span>
+                  <span>Demo kms</span>
+                  <span>Electric</span>
+                  <span>Automatic</span>
+                </div>
+                <div class="car-footer">
+                  <span>WLTP range up to 513 km</span>
+                  <span class="car-link" onclick="scrollToSection('contact')"
+                    >Enquire</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- CAR 4 -->
+            <article
+              class="car-card"
+              data-condition="used"
+              data-year="2019"
+              data-fuel="petrol"
+              data-price="24990"
+              data-images="[&quot;https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/3764989/pexels-photo-3764989.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/1402787/pexels-photo-1402787.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;]"
+            >
+              <div
+                class="car-image"
+                style="background-image:url('https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=800');"
+              >
+                <span class="car-chip chip-used">Used</span>
+              </div>
+              <div class="car-body">
+                <div class="car-title-line">
+                  <h3 class="car-title">Mazda 3 Hatchback</h3>
+                  <span class="car-price">$24,990</span>
+                </div>
+                <div class="car-meta">
+                  <span>2019</span>
+                  <span>89,000 km</span>
+                  <span>Petrol</span>
+                  <span>Automatic</span>
+                </div>
+                <div class="car-footer">
+                  <span>One private owner</span>
+                  <span class="car-link" onclick="scrollToSection('contact')"
+                    >Enquire</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- CAR 5 -->
+            <article
+              class="car-card"
+              data-condition="used"
+              data-year="2021"
+              data-fuel="hybrid"
+              data-price="49990"
+              data-images="[&quot;https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/799443/pexels-photo-799443.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/3764989/pexels-photo-3764989.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;]"
+            >
+              <div
+                class="car-image"
+                style="background-image:url('https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg?auto=compress&cs=tinysrgb&w=800');"
+              >
+                <span class="car-chip chip-used">Used</span>
+              </div>
+              <div class="car-body">
+                <div class="car-title-line">
+                  <h3 class="car-title">Hyundai Ioniq Hybrid</h3>
+                  <span class="car-price">$49,990</span>
+                </div>
+                <div class="car-meta">
+                  <span>2021</span>
+                  <span>45,000 km</span>
+                  <span>Hybrid</span>
+                  <span>Automatic</span>
+                </div>
+                <div class="car-footer">
+                  <span>Balance of new car warranty</span>
+                  <span class="car-link" onclick="scrollToSection('contact')"
+                    >Enquire</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- CAR 6 -->
+            <article
+              class="car-card"
+              data-condition="new"
+              data-year="2024"
+              data-fuel="petrol"
+              data-price="27990"
+              data-images="[&quot;https://images.pexels.com/photos/3764989/pexels-photo-3764989.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;,&quot;https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg?auto=compress&cs=tinysrgb&w=1200&quot;]"
+            >
+              <div
+                class="car-image"
+                style="background-image:url('https://images.pexels.com/photos/3764989/pexels-photo-3764989.jpeg?auto=compress&cs=tinysrgb&w=800');"
+              >
+                <span class="car-chip chip-new">Demo</span>
+              </div>
+              <div class="car-body">
+                <div class="car-title-line">
+                  <h3 class="car-title">Suzuki Swift Sport</h3>
+                  <span class="car-price">$27,990</span>
+                </div>
+                <div class="car-meta">
+                  <span>2024</span>
+                  <span>Delivery kms</span>
+                  <span>Petrol</span>
+                  <span>Automatic</span>
+                </div>
+                <div class="car-footer">
+                  <span>3-year manufacturer warranty</span>
+                  <span class="car-link" onclick="scrollToSection('contact')"
+                    >Enquire</span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT + PHONE CONSULT FORM -->
+      <section id="contact">
+        <div class="section-inner">
+          <div class="section-header">
+            <span class="section-kicker">Contact & Phone Consultations</span>
+            <h2 class="section-title">Let’s talk about your next car</h2>
+            <p class="section-subtitle">
+              Fill in the form to book a phone consultation. We’ll call you back in your preferred
+              time window with a shortlist of cars that match your needs and budget.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Contact details -->
+            <div class="contact-card">
+              <div class="contact-details">
+                <div class="contact-row">
+                  <span class="contact-label">Phone</span>
+                  <span class="contact-main">+61 400 000 000</span>
+                  <span class="contact-pill">Available on WhatsApp & SMS</span>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-label">Email</span>
+                  <span class="contact-main">hello@drivelinemotors.com.au</span>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-label">Showroom</span>
+                  <span class="contact-main">123 Example Road, Brisbane QLD 4000</span>
+                  <span class="contact-label">Opening hours</span>
+                  <span>Mon–Fri 9:00–17:30 • Sat 9:00–13:00</span>
+                </div>
+              </div>
+
+              <div class="contact-map">
+                <!-- Replace with your real Google Maps embed -->
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3539.059234578073!2d153.021072!3d-27.470125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b915a062f1e4b2b%3A0x502a35af3deaf40!2sBrisbane%20QLD!5e0!3m2!1sen!2sau!4v1700000000000"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+
+            <!-- Phone consultation form -->
+            <form class="form-card" id="consultForm">
+              <h3>Book a phone consultation</h3>
+              <p>
+                We’ll get back to you by the next business day. No pressure to buy – just clear answers
+                and a shortlist that fits your situation in Australia.
+              </p>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="name">Full name</label>
+                  <input type="text" id="name" required placeholder="Enter your full name" />
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Mobile number</label>
+                  <input type="tel" id="phone" required placeholder="+61 ..." />
+                  <span>Use an Australian mobile if possible so we can call or text you.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email (optional)</label>
+                  <input type="email" id="email" placeholder="To send you matching offers" />
+                </div>
+
+                <div class="form-group">
+                  <label for="datetime">Preferred date & time</label>
+                  <input type="datetime-local" id="datetime" />
+                  <span>You can also just select an approximate time.</span>
+                </div>
+
+                <div class="form-group form-row-full">
+                  <label for="topic">Consultation type</label>
+                  <select id="topic" class="form-select">
+                    <option value="new">New / Demo vehicles</option>
+                    <option value="used">Used cars</option>
+                    <option value="tradein">Trade-in appraisal</option>
+                    <option value="finance">Finance / leasing</option>
+                    <option value="other">Not sure / something else</option>
+                  </select>
+                </div>
+
+                <div class="form-group form-row-full">
+                  <label for="message">Tell us briefly what you’re looking for</label>
+                  <textarea
+                    id="message"
+                    placeholder="Approximate budget, type of driving (city, long trips, off-road...), max kms, body type (SUV, hatch, ute, etc.)"
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <p class="form-note">
+                  <strong>Privacy:</strong> your details will only be used to contact you regarding
+                  your consultation request.
+                </p>
+                <button type="submit" class="btn-primary">
+                  Send request 📩
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- IMAGE MODAL FOR CARS -->
+    <div id="carModal" class="car-modal">
+      <div class="car-modal-overlay" id="carModalOverlay"></div>
+      <div class="car-modal-content">
+        <button class="car-modal-close" id="carModalClose" aria-label="Close gallery">
+          ×
+        </button>
+
+        <div class="car-modal-main">
+          <div class="car-modal-image-wrapper">
+            <button class="car-modal-nav car-modal-prev" id="carModalPrev" aria-label="Previous photo">
+              ‹
+            </button>
+            <img id="carModalMainImage" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect fill='%23f0f0f0' width='400' height='300'/%3E%3C/svg%3E" alt="Car photo" />
+            <button class="car-modal-nav car-modal-next" id="carModalNext" aria-label="Next photo">
+              ›
+            </button>
+          </div>
+
+          <div class="car-modal-thumbs" id="carModalThumbs"></div>
+        </div>
+
+        <div class="car-modal-info">
+          <h3 id="carModalTitle"></h3>
+          <p id="carModalSubtitle"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <span>© <span id="year"></span> DriveLine Motors. All rights reserved.</span>
+        <span>New • Used • Honest advice for Australian drivers</span>
+      </div>
+    </footer>
+
+    <!-- Main script -->
+    <script src="script.js"></script>
+  </body>
+</html>
+
